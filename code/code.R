@@ -1,6 +1,5 @@
 # ECO346 Part II: W2 (Robinson) and D1 (domestic remittances), FA24-BED-034
-# Run from the repository root:  Rscript code/part2.R
-# DO NOT RUN before the prediction form has been submitted.
+
 
 library(sf)
 library(dplyr)
